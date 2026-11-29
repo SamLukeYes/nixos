@@ -159,6 +159,7 @@
             inherit inputs;
           };
           modules = commonModules ++ [
+            archix.nixosModules.default
             ./iso.nix
           ];
         };
