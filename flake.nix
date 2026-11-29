@@ -75,7 +75,7 @@
           time.timeZone = "Asia/Shanghai";
           system.stateVersion = "26.05";
 
-          nix.registry = {
+          nix.registry = lib.mkDefault {
             nixpkgs.to = {
               type = "path";
               path = nixpkgs;
