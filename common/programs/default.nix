@@ -11,7 +11,6 @@
     ./foliate.nix
     ./git.nix
     ./gnupg.nix
-    ./libreoffice.nix
     ./misc-cli.nix
     ./nodejs.nix
     ./pacman.nix
