@@ -7,6 +7,9 @@
     ./optional/desktop/gnome.nix
   ];
 
+  # silence warning
+  boot.zfs.forceImportRoot = false;
+
   environment.systemPackages = [
     config.services.mihomo.package
     pkgs.arch-install-scripts
