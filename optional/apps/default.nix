@@ -5,6 +5,7 @@
     ./audacity.nix
     ./java
     ./gimp.nix
+    ./keepassxc.nix
     ./ollama.nix
     ./syncthing.nix
     ./telegram.nix
