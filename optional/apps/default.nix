@@ -2,6 +2,7 @@
 
 {
   imports = [
+    ./audacity.nix
     ./java
     ./gimp.nix
     ./ollama.nix

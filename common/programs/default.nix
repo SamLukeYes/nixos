@@ -3,7 +3,6 @@
 {
   imports = [
     ./android.nix
-    ./audacity.nix
     ./czkawka.nix
     ./dconf.nix
     ./direnv.nix
