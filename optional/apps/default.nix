@@ -4,6 +4,7 @@
   imports = [
     ./java
     ./gimp.nix
+    ./ollama.nix
     ./telegram.nix
     ./vscode.nix
   ];

@@ -19,11 +19,6 @@
 
     logind.settings.Login.HandleLidSwitch = "ignore";
 
-    ollama = {
-      enable = true;
-      package = pkgs.ollama-vulkan;
-    };
-
     openssh = {
       enable = true;
       settings.PasswordAuthentication = false;
