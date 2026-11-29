@@ -17,7 +17,6 @@
     ./misc-cli.nix
     ./nodejs.nix
     ./pacman.nix
-    ./pixi.nix
     ./ppsspp.nix
     ./xonsh.nix
     ./xournalpp.nix
