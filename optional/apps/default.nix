@@ -6,6 +6,7 @@
     ./java
     ./gimp.nix
     ./ollama.nix
+    ./syncthing.nix
     ./telegram.nix
     ./vscode.nix
   ];
