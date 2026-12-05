@@ -73,7 +73,7 @@
         nix-index-database.nixosModules.nix-index
         {
           time.timeZone = "Asia/Shanghai";
-          system.stateVersion = "26.05";
+          system.stateVersion = "26.11";
 
           nix.registry = lib.mkDefault {
             nixpkgs.to = {
