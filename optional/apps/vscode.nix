@@ -42,6 +42,7 @@
 
   users.persistence.directories = [
     ".config/Code"
+    ".copilot"
     ".vscode"
     ".vscode-shared"
 
