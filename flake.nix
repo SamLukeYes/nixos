@@ -46,6 +46,7 @@
       # When patches are added, the list is applied to the nixpkgs source tree.
       channel-patches = [
         # Add nixpkgs patches here
+        ./patches/fix-sequoia-sq.patch  # https://github.com/NixOS/nixpkgs/pull/606973
       ];
       
       getPatchedNixpkgs = system:

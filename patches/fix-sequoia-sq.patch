@@ -1,0 +1,31 @@
+From 37876ef7438c27340c9b05c1707e905b52e0db52 Mon Sep 17 00:00:00 2001
+From: Sergei Trofimovich <slyich@gmail.com>
+Date: Thu, 24 Dec 2026 16:41:29 +0000
+Subject: [PATCH] sequoia-sq: disable tests (always fail on rust-1.100)
+
+Without the change the tests fail as https://hydra.nixos.org/build/358362723:
+
+```
+thread 'cli::pki::vouch::replay::sq_pki_vouch_replay' (8995) panicked at /build/sequoia-sq-1.5.1-vendor/source-registry-0/assert_cmd-2.2.2/src/cargo.rs:232:5:
+`CARGO_BIN_EXE_sq` is unset
+help: if this is running within a unit test, move it to an integration test to gain access to `CARGO_BIN_EXE_sq`
+```
+---
+ pkgs/by-name/se/sequoia-sq/package.nix | 4 +++-
+ 1 file changed, 3 insertions(+), 1 deletion(-)
+
+diff --git a/pkgs/by-name/se/sequoia-sq/package.nix b/pkgs/by-name/se/sequoia-sq/package.nix
+index 8d908e5291bf59..d000dd52021ba4 100644
+--- a/pkgs/by-name/se/sequoia-sq/package.nix
++++ b/pkgs/by-name/se/sequoia-sq/package.nix
+@@ -55,7 +55,9 @@ rustPlatform.buildRustPackage (finalAttrs: {
+   # key store daemon binds a loopback socket
+   __darwinAllowLocalNetworking = true;
+ 
+-  doCheck = true;
++  # Had to disable checks and installchecks on rust 1.100 untils fixed upstream:
++  #   https://gitlab.com/sequoia-pgp/sequoia-sq/-/work_items/677
++  doCheck = false;
+   nativeInstallCheckInputs = [ versionCheckHook ];
+   doInstallCheck = true;
+   versionCheckProgramArg = "version";
